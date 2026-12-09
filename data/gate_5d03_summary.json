@@ -1,0 +1,13 @@
+{
+  "gate": "Gate 5D-03",
+  "results": {
+    "lorentzian": {
+      "R_SUSY_err": 3.898473140556237e-12,
+      "D_RS_intertw_err": 7.826909474409842e-13
+    },
+    "euclidean": {
+      "R_SUSY_err": 3.877991205957278e-12,
+      "D_RS_intertw_err": 7.809355213048116e-13
+    }
+  }
+}

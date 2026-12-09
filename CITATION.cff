@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Full-Spacetime 2D (r, theta) One-Loop Quantum Gravity, Spin-3/2 Gravitino Zero Modes, and Asymptotic PT-Exceptional Points on 5D Rotating 1/16-BPS AdS5 CCLP Black Holes"
+message: "If you use this software, datasets, or manuscript, please cite this artifact."
+type: software
+authors:
+  - family-names: Rosero
+    given-names: Edwin
+repository-code: "https://github.com/walkthroughwonder/ads5-116bps-cclp-super-schwarzian"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-09"
+keywords:
+  - quantum gravity
+  - AdS5 black holes
+  - CCLP black hole
+  - 1/16-BPS black holes
+  - 5D gauged supergravity
+  - Rarita-Schwinger
+  - Super-Schwarzian
+  - PT symmetry
+  - spectral methods

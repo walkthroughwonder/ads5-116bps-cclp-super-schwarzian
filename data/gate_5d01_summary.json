@@ -1,0 +1,17 @@
+{
+  "gate": "Gate 5D-01",
+  "results": {
+    "lorentzian": {
+      "rel_Ric": 5.499805180250372e-13,
+      "rel_MaxCS": 2.9098759676206827e-13,
+      "intertwining_full": 2.4908153326624177e-09,
+      "intertwining_int": 7.78912546035334e-11
+    },
+    "euclidean": {
+      "rel_Ric": 7.475249372203275e-13,
+      "rel_MaxCS": 2.112690194879367e-13,
+      "intertwining_full": 2.4881885703877983e-09,
+      "intertwining_int": 7.813718604186782e-11
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Full-Spacetime 2D (r, theta) One-Loop Quantum Gravity, Spin-3/2 Gravitino Zero Modes, and Asymptotic PT-Exceptional Points on 5D Rotating 1/16-BPS AdS5 CCLP Black Holes",
+  "upload_type": "software",
+  "description": "Standalone zero-finite-difference (ComplexDual/ComplexJet2) 20-component Einstein-Maxwell-Chern-Simons and 20-component Rarita-Schwinger gravitino 2D (r, theta) spectral solver on unequal-spin and equal-spin 5D Chong-Cvetic-Lu-Pope (CCLP) AdS5 black holes in minimal 5D N=2 gauged supergravity (1/4-BPS in 5D, uplifting to 1/16-BPS in 10D Type IIB). Includes exact horizon-factored metric/determinant arithmetic, polar Frobenius boundary conditions, 8-gate verification harness, complexified finite-T SUSY saddle and xi_GF invariance audits, covariant SU(2)_L triplet checks, asymptotic r_max -> infinity PT-EP bubble tracking, archived JSON datasets, publication figure, and manuscript.",
+  "creators": [
+    {
+      "name": "Rosero, Edwin",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "quantum gravity",
+    "AdS5 black holes",
+    "CCLP black hole",
+    "1/16-BPS black holes",
+    "5D gauged supergravity",
+    "Chern-Simons",
+    "Rarita-Schwinger",
+    "Super-Schwarzian",
+    "SU(1,1|1)",
+    "PT symmetry",
+    "exceptional point",
+    "spectral methods"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24760109",
+      "relation": "continues",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24738198",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24717016",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
