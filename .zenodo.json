@@ -1,7 +1,7 @@
 {
-  "title": "Full-Spacetime 2D (r, theta) One-Loop Quantum Gravity, Spin-3/2 Gravitino Zero Modes, and Asymptotic PT-Exceptional Points on 5D Rotating 1/16-BPS AdS5 CCLP Black Holes",
+  "title": "Full-Spacetime 2D (r, theta) One-Loop Quantum Gravity on 5D Rotating 1/16-BPS AdS5 CCLP Black Holes: Covariant DeWitt R_xi Gauge Invariance, Falsification of the Decoupled-Gauge PT-EP Bubble, Holonomy-Shifted Complex SUSY Pairing, and Zero-Parameter Analytic Super-Schwarzian Slopes",
   "upload_type": "software",
-  "description": "Standalone zero-finite-difference (ComplexDual/ComplexJet2) 20-component Einstein-Maxwell-Chern-Simons and 20-component Rarita-Schwinger gravitino 2D (r, theta) spectral solver on unequal-spin and equal-spin 5D Chong-Cvetic-Lu-Pope (CCLP) AdS5 black holes in minimal 5D N=2 gauged supergravity (1/4-BPS in 5D, uplifting to 1/16-BPS in 10D Type IIB). Includes exact horizon-factored metric/determinant arithmetic, polar Frobenius boundary conditions, 8-gate verification harness, complexified finite-T SUSY saddle and xi_GF invariance audits, covariant SU(2)_L triplet checks, asymptotic r_max -> infinity PT-EP bubble tracking, archived JSON datasets, publication figure, and manuscript.",
+  "description": "Standalone zero-finite-difference (ComplexDual/ComplexJet2) 20-component Einstein-Maxwell-Chern-Simons (decoupled O_20 and exact DeWitt-covariant R_xi L_cov) and 20-component Rarita-Schwinger gravitino 2D (r, theta) spectral solvers on unequal-spin and equal-spin 5D Chong-Cvetic-Lu-Pope (CCLP) AdS5 black holes in minimal 5D N=2 gauged supergravity (1/4-BPS in 5D, uplifting to 1/16-BPS in 10D Type IIB). Includes exact DeWitt supermetric and GHP conformal rotation, two-parameter (xi_g, xi_A) gauge-invariance falsification of the decoupled-gauge n_tau=3 PT-EP bubble, exact complexified finite-T_H SUSY saddle Killing spinors, linearized local-SUSY intertwining map S_eps, holonomy-shifted level-by-level Bose-Fermi pairing, zero-free-parameter analytic BHIT/NHEG slope derivations and U(1)^3 -> U(1)_R susceptibility proof, two independent zero-shared-code 1D radial ODE benchmarks (static RN-AdS5 and equal-spin CCLP Maurer-Cartan), 12-gate verification harness (5D-00..5D-11), archived JSON datasets, publication figure, and manuscript.",
   "creators": [
     {
       "name": "Rosero, Edwin",
@@ -15,12 +15,12 @@
     "CCLP black hole",
     "1/16-BPS black holes",
     "5D gauged supergravity",
+    "DeWitt supermetric",
+    "R_xi gauge invariance",
     "Chern-Simons",
     "Rarita-Schwinger",
     "Super-Schwarzian",
     "SU(1,1|1)",
-    "PT symmetry",
-    "exceptional point",
     "spectral methods"
   ],
   "related_identifiers": [
