@@ -6,9 +6,17 @@ authors:
   - family-names: Rosero
     given-names: Edwin
 repository-code: "https://github.com/walkthroughwonder/ads5-116bps-cclp-super-schwarzian"
+doi: "10.5281/zenodo.25087061"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25087061"
+    description: "Zenodo archive for Paper IV v2.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25087060"
+    description: "Zenodo concept DOI (all versions)"
 license: MIT
 version: "2.0.0"
-date-released: "2026-12-10"
+date-released: "2026-12-11"
 keywords:
   - quantum gravity
   - AdS5 black holes

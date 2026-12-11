@@ -1,6 +1,7 @@
 # Full-Spacetime 2D $(r,\theta)$ One-Loop Quantum Gravity on 5D Rotating 1/16-BPS AdS₅ CCLP Black Holes
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25087061.svg)](https://doi.org/10.5281/zenodo.25087061)
 
 **Covariant DeWitt $R_\xi$ Gauge Invariance, Falsification of the Decoupled-Gauge $\mathcal{PT}$-EP Bubble, Holonomy-Shifted Complex SUSY Pairing, Zero-Parameter Analytic Super-Schwarzian Slopes, and Zero-Shared-Code 1D ODE Benchmarks.**
 
