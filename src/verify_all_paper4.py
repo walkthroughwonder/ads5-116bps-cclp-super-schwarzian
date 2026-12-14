@@ -116,10 +116,15 @@ def verify_archived_datasets():
 
     with open(DATA_DIR / "gate_5d10_nheg_bhit_analytic.json") as f:
         d10 = json.load(f)
-    assert d10["first_law_max_err"] < 1e-8
+    assert d10["first_law_max_err"] < 1e-14
     for sp_data in d10["spins"].values():
         assert sp_data["rel_err_ten2"] < 0.01
         assert sp_data["rel_err_rs15"] < 0.015
+        assert sp_data["chi3_sym_asym"] < 1e-10
+        a_s, b_s = sp_data["a"], sp_data["b"]
+        r_ex = 1.0 + ((1.0 - a_s * a_s) ** 2 + (1.0 - b_s * b_s) ** 2) / (3.0 * (a_s + b_s) ** 2 * (a_s + b_s + 2.0) ** 2)
+        r_num = sp_data["chi_QQ_fixedJ"] / sp_data["Chi3_eigs_dr1e5"][0]
+        assert abs(r_num - r_ex) / r_ex < 1e-4
 
     with open(DATA_DIR / "gate_5d11_1d_benchmarks.json") as f:
         d11 = json.load(f)
